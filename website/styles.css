@@ -67,6 +67,15 @@ article p,#sanctuary p:not(.label) {margin:.8rem 0 1rem;color:#40584e}
 article a,#sanctuary a {font-weight:600;text-decoration-color:#bc8078}
 article a {margin-top:auto}
 article a:hover,#sanctuary a:hover {color:#924e46}
+.gallery-section {padding:clamp(3rem,6vw,6rem) 0}
+.gallery-section h2 {margin-bottom:.8rem}
+.gallery-intro {font-size:1.15rem;color:#40584e;margin-bottom:2rem}
+.gallery-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:1.5rem}
+.gallery-card {overflow:hidden;background:#fff;border-radius:14px;box-shadow:0 8px 25px #203b3012}
+.gallery-placeholder {aspect-ratio:4/3;background:linear-gradient(135deg,#dce7dc,#a9c4b4);display:grid;place-items:center;color:#29483a;font-family:var(--serif);font-size:1.5rem;text-align:center;padding:1rem}
+.gallery-card figcaption {display:flex;flex-direction:column;gap:.3rem;padding:1rem 1.2rem;text-align:left;font:1rem/1.5 "Segoe UI",Arial,sans-serif}
+.gallery-card figcaption strong {font-family:var(--serif);font-size:1.45rem;font-weight:400}
+.gallery-card figcaption span {color:#40584e}
 #sanctuary,.enquiries {display:grid;align-items:center;grid-template-columns:1fr 1fr;gap:8%}
 #sanctuary {border-top:1px solid #324c3838;padding-block:clamp(4rem,7vw,8rem)}
 #sanctuary img {width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:33% center;border-radius:50% 50% 10px 10px}
