@@ -37,7 +37,7 @@ nav a:hover,footer a:hover {text-decoration:underline}
 .art,.art img,.art:after {position:absolute;inset:0;width:100%;height:100%}
 .art {z-index:-1;overflow:hidden}
 .art img {object-fit:cover;object-position:68% 50%;opacity:0;transition:opacity .6s}
-.art img:first-child {object-position:85% center}
+.art img:first-child {object-fit:contain;object-position:center center;background:#162b23}
 .art img.active {opacity:1}
 .art:after {content:"";background:linear-gradient(180deg,#07170fd4,transparent 31%,transparent 73%,#09161188),linear-gradient(90deg,#071910b5,rgba(8,24,16,.49) 33%,transparent 68%)}
 .intro {margin-left:1vw}
@@ -108,7 +108,7 @@ footer .brand img {width:39px}
   nav a+a {border-top:1px solid #203b3026}
   h1 {font-size:10.6vw}
   .summary {max-width:49vw}
-  .art img:first-child {object-position:93% center}
+  .art img:first-child {object-position:center center}
   .hero.alt h1 {max-width:52vw;font-size:8vw}
   .stories h3 {font-size:1.5rem}
   footer {flex-wrap:wrap}
@@ -119,6 +119,7 @@ footer .brand img {width:39px}
   .hero {align-items:flex-end;min-height:clamp(660px,87svh,820px);padding:19rem var(--side) 6.6rem}
   .intro {margin:0}
   .art img,.art img:first-child {height:74%;object-position:99% top}
+  .art img:first-child {object-fit:contain;object-position:center top}
   .art img:not(:first-child) {object-position:85% 45%}
   .art:after {background:linear-gradient(180deg,#0a1c17bf,transparent 27%,#162b2310 38%,#162b23de 62%,#162b23 74%)}
   .location {font-size:.77rem;text-shadow:0 1px 6px #000}
