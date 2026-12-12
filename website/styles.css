@@ -38,7 +38,7 @@ nav a:hover,footer a:hover {text-decoration:underline}
 .art {z-index:-1;overflow:hidden}
 .art:before {content:"";background:url("assets/sanctuary.jpg") center / cover no-repeat;filter:blur(22px) brightness(.65);transform:scale(1.06)}
 .art img {object-fit:cover;object-position:68% 50%;opacity:0;transition:opacity .6s}
-.art img:first-child {left:auto;right:0;width:33.333%;object-fit:contain;object-position:right center}
+.art img:first-child {left:auto;right:5%;width:33.333%;object-fit:contain;object-position:right center}
 .art img.active {opacity:1}
 .art:after {content:"";background:linear-gradient(180deg,#07170fd4,transparent 31%,transparent 73%,#09161188),linear-gradient(90deg,#071910b5,rgba(8,24,16,.49) 33%,transparent 68%)}
 .intro {margin-left:1vw}
@@ -120,7 +120,7 @@ footer .brand img {width:39px}
   .hero {align-items:flex-end;min-height:clamp(660px,87svh,820px);padding:19rem var(--side) 6.6rem}
   .intro {margin:0}
   .art img,.art img:first-child {height:74%;object-position:99% top}
-  .art img:first-child {width:45%;left:auto;right:0;object-fit:contain;object-position:right top}
+  .art img:first-child {width:45%;left:auto;right:5%;object-fit:contain;object-position:right top}
   .art img:not(:first-child) {object-position:85% 45%}
   .art:after {background:linear-gradient(180deg,#0a1c17bf,transparent 27%,#162b2310 38%,#162b23de 62%,#162b23 74%)}
   .location {font-size:.77rem;text-shadow:0 1px 6px #000}
