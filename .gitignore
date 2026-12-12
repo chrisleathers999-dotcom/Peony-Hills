@@ -1,0 +1,21 @@
+# This project also contains private notes, local publishing tools and archives.
+# Only the public site and its version control files belong in the repository.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/.github/
+!/.github/workflows/
+!/.github/workflows/publish.yml
+!/.github/publish.py
+!/website/
+!/website/index.html
+!/website/site.js
+!/website/styles.css
+!/website/assets/
+!/website/assets/peony.svg
+!/website/assets/waimate-peonies.jpg
+!/website/assets/sanctuary.jpg
+!/website/assets/fishing.jpg
+!/website/assets/wedding.jpg
+!/website/assets/camp.jpg
