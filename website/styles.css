@@ -260,3 +260,10 @@ article img,.gallery-card {box-shadow:0 12px 30px #6746381a}
  .hero .art img,.hero .art img:first-child,.hero .art img:nth-child(n){object-position:100% 45%}
  .hero .art img:first-child{object-position:88% 45%}
 }
+
+/* Mobile: preserve complete subjects instead of cropping them with cover. */
+@media(max-width:730px){
+ .hero .art img,.hero .art img:first-child,.hero .art img:nth-child(n){
+  inset:0;width:100%;height:74%;object-fit:contain;object-position:right center;
+ }
+}
