@@ -104,3 +104,24 @@ copy.addEventListener('click', async () => {
   }
 });
 updateMessage();
+
+// Photo gallery: swipe on phones, arrows on larger screens.
+const gallery = document.querySelector('.gallery-grid');
+if (gallery) {
+  const cards = [...gallery.querySelectorAll('.gallery-card')];
+  const count = document.querySelector('.gallery-count');
+  const go = step => {
+    const index = Math.round(gallery.scrollLeft / (cards[0].getBoundingClientRect().width + 16));
+    cards[Math.max(0, Math.min(cards.length - 1, index + step))].scrollIntoView({behavior:'smooth',block:'nearest',inline:'start'});
+  };
+  document.querySelector('.gallery-prev').addEventListener('click', () => go(-1));
+  document.querySelector('.gallery-next').addEventListener('click', () => go(1));
+  const updateCount = () => {
+    const index = cards.reduce((best,card,i) => Math.abs(card.getBoundingClientRect().left-gallery.getBoundingClientRect().left) < Math.abs(cards[best].getBoundingClientRect().left-gallery.getBoundingClientRect().left) ? i : best,0);
+    count.textContent = (index+1)+' of '+cards.length;
+  };
+  gallery.addEventListener('scroll', updateCount, {passive:true});
+  gallery.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); go(e.key === 'ArrowRight' ? 1 : -1); }
+  });
+}
