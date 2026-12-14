@@ -211,3 +211,7 @@ article img,.gallery-card {box-shadow:0 12px 30px #6746381a}
 .gallery-card figcaption strong{font-size:1.12rem}
 .gallery-card figcaption span{font-size:.9rem}
 @media(max-width:730px){.gallery-card img{height:clamp(250px,72vw,430px)}.gallery-section{padding-inline:0}.gallery-grid{width:100%}}
+
+/* Keep all homepage slides in the identical responsive frame on desktop and mobile. */
+.hero .art img,.hero .art img:first-child{inset:0;left:0;right:0;width:100%;height:100%;object-fit:cover;object-position:center center}
+@media(max-width:730px){.hero .art img,.hero .art img:first-child{inset:0;left:0;right:0;width:100%;height:100%;object-fit:cover;object-position:center center}}
