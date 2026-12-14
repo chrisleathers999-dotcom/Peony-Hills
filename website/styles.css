@@ -1,7 +1,7 @@
 :root {
-  --ink:#213d32;
-  --paper:#fbf9f2;
-  --pink:#f8d2c8;
+  --ink:#493e35;
+  --paper:#fff9f1;
+  --pink:#f4b9a7;
   --serif: Georgia, "Times New Roman", serif;
   --side:max(6vw, (100vw - 1540px)/2);
 }
@@ -167,3 +167,18 @@ footer .brand img {width:39px}
   html {scroll-behavior:auto}
   * {transition:none!important}
 }
+
+/* Warm country-garden palette */
+body {background:linear-gradient(180deg,#fff9f1 0%,#fff3e7 55%,#fffaf3 100%)}
+.hero {background:#503e34}
+.art:after {background:linear-gradient(180deg,#33241ec9,transparent 32%,transparent 65%,#35241d9c),linear-gradient(90deg,#3a281fba,rgba(64,39,28,.46) 40%,transparent 75%)}
+.button {background:#f4b9a7;color:#49352d;box-shadow:0 5px 16px #3c241b20}
+.button:hover {background:#ffdac9}
+.contact {background:#fff4e7}
+.label {color:#a45c51}
+article img,.gallery-card {box-shadow:0 12px 30px #6746381a}
+.gallery-card {background:#fffdf8}
+.gallery-placeholder {background:linear-gradient(135deg,#f9dfcf,#e7c4b3);color:#66473b}
+#enquire,footer {background:#58463b;color:#fff8ee}
+.enquiries .label,.phone {color:#ffd4bd}
+@media(max-width:730px){.art:after {background:linear-gradient(180deg,#35241dbb,transparent 27%,#503e3410 38%,#503e34dc 62%,#503e34 74%)}}
