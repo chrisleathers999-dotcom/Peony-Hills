@@ -111,8 +111,8 @@ if (gallery) {
   const cards = [...gallery.querySelectorAll('.gallery-card')];
   const count = document.querySelector('.gallery-count');
   const go = step => {
-    const index = Math.round(gallery.scrollLeft / (cards[0].getBoundingClientRect().width + 16));
-    cards[Math.max(0, Math.min(cards.length - 1, index + step))].scrollIntoView({behavior:'smooth',block:'nearest',inline:'start'});
+    const index = cards.reduce((best,card,i) => Math.abs(card.offsetLeft-gallery.scrollLeft) < Math.abs(cards[best].offsetLeft-gallery.scrollLeft) ? i : best,0);
+    gallery.scrollTo({left:cards[Math.max(0, Math.min(cards.length - 1, index + step))].offsetLeft - cards[0].offsetLeft,behavior:'smooth'});
   };
   document.querySelector('.gallery-prev').addEventListener('click', () => go(-1));
   document.querySelector('.gallery-next').addEventListener('click', () => go(1));
