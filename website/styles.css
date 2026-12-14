@@ -182,3 +182,14 @@ article img,.gallery-card {box-shadow:0 12px 30px #6746381a}
 #enquire,footer {background:#58463b;color:#fff8ee}
 .enquiries .label,.phone {color:#ffd4bd}
 @media(max-width:730px){.art:after {background:linear-gradient(180deg,#35241dbb,transparent 27%,#503e3410 38%,#503e34dc 62%,#503e34 74%)}}
+
+/* Swipeable, mobile-first photo gallery */
+.gallery-controls{display:flex;align-items:center;justify-content:flex-end;gap:1rem;margin:-.8rem 0 1rem}
+.gallery-controls button{border:1px solid #bca69a;border-radius:50%;width:44px;height:44px;background:#fffdf8;color:#58463b;font-size:1.8rem;cursor:pointer}
+.gallery-count{font-size:.95rem;color:#58463b;min-width:3.5rem;text-align:center}
+.gallery-grid{display:flex;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;scroll-behavior:smooth;gap:1rem;padding:.3rem .2rem 1.1rem;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.gallery-card{flex:0 0 min(78vw,380px);scroll-snap-align:start;margin:0}
+.gallery-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.gallery-card figcaption{margin-top:0}
+@media(min-width:850px){.gallery-card{flex-basis:min(31vw,380px)}}
+@media(prefers-reduced-motion:reduce){.gallery-grid{scroll-behavior:auto}}
