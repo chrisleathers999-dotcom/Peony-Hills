@@ -33,7 +33,7 @@ const slides = [
   [title.textContent, intro.textContent, explore.textContent, '#experiences'],
   ['Village Pond', 'Spend a quiet afternoon fishing by the pond. We’ll have the gear ready for you.', 'Explore fishing', '#fishing'],
   ['Gather here', 'Celebrate a wedding or bring your team together in the Waimate countryside.', 'Weddings & events', '#events'],
-  ['Stay a while', 'Camp out under the stars or settle in for the night at our Airbnb.', 'Explore stays', '#stay']
+  ['Stay a while', 'Bring your campervan and ask about parking near the barn, or settle in at our Airbnb.', 'Explore stays', '#stay']
 ];
 const dots = [...hero.querySelectorAll('.dots button')];
 const pictures = hero.querySelectorAll('.art img');
@@ -75,8 +75,8 @@ const enquiries = {
   Photography: 'Hello Peony Hills, could we arrange a photography session? What dates and locations are available?',
   Wedding: 'Hello Peony Hills, we’re planning a wedding. Could we arrange a viewing and discuss guest numbers and pricing?',
   Corporate: 'Hello Peony Hills, we’re organising a team get-together. Could we discuss group sizes, dates and pricing?',
-  Stay: 'Hello Peony Hills, could you tell me about camping and Airbnb options, prices and availability?',
-  Camping: 'Hello Peony Hills, could you tell me about camping availability, facilities and nightly rates?',
+  Stay: 'Hello Peony Hills, could you tell me about campervan parking and Airbnb options, prices and availability?',
+  Campervan: 'Hello Peony Hills, could you tell me about campervan parking near the barn, facilities and nightly rates?',
   Airbnb: 'Hello Peony Hills, could you send me the link to your Airbnb listing?',
   Taxidermy: 'Hello Peony Hills, I’m interested in taxidermy. Could you tell me more about what you offer?'
 };
