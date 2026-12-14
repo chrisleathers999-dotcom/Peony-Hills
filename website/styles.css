@@ -246,3 +246,11 @@ article img,.gallery-card {box-shadow:0 12px 30px #6746381a}
  }
  .hero .art:before{background-size:cover}
 }
+
+/* Restore original right-weighted mobile compositions while preserving the full slide frame. */
+@media(max-width:730px){
+ .hero .art img,.hero .art img:first-child,.hero .art img:nth-child(n){
+  inset:0;width:100%;height:74%;object-fit:cover;object-position:85% 45%;
+ }
+ .hero .art img:first-child{object-position:70% 45%}
+}
